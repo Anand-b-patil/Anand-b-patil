@@ -1,123 +1,155 @@
-<h1 align="center">Hi 👋, I'm Anand Patil</h1>
-<h3 align="center">🤖 AI/ML Enthusiast | 🧠 Machine Learning & Deep Learning Practitioner</h3>
+# Hi 👋, I'm Anand Patil
+
+### 💻 SAP ABAP Developer | 🤖 AI/ML Enthusiast | 🚀 Backend Developer
 
 ---
 
 ### 💡 About Me
-- Final-year **B.E. Computer Science** student at **Angadi Institute of Technology and Management**
-- Passionate about building **AI-driven real-world applications**
-- Experienced in developing end-to-end ML/DL pipelines using **TensorFlow**, **PyTorch**, and **scikit-learn**
-- Skilled in **FastAPI**, **Flask**, and basic **Full-Stack Development (React, HTML/CSS/JS)**
-- Focused on creating intelligent, scalable, and production-ready systems
-- 📩 Reach me: **ap6272440@gmail.com**
-- 🌍 Based in **Belagavi, Karnataka, India**
+
+- Software Development Intern at **Sony India Software Centre (SISC), Bengaluru**.
+- Working with **SAP ABAP, ABAP Objects, CDS Views, RAP and OData**.
+- Certified **SAP Associate – Back-End Developer – ABAP Cloud**.
+- Exploring **SAP Joule Studio, AI Agents and Generative AI**.
+- Experienced in building AI-powered applications using **Python, FastAPI, PyTorch and TensorFlow**.
+- Interested in **Deep Learning, NLP, RAG, LLMs and Backend Development**.
+- Passionate about solving real-world problems through software development and AI.
+
+📩 Email: [ap6272440@gmail.com](mailto\:ap6272440@gmail.com)
+🌍 Location: Karnataka, India
 
 ---
 
 ### 🚀 Featured Projects
-#### 📌 [InsightMail – AI Email Summarization & Inbox Intelligence](https://github.com/Anand-b-patil/InsightMail)
-An **AI-powered email analytics platform** that summarizes emails, extracts actionable insights, identifies tasks, and generates quick replies.  
-**Tech:** Python, Flask, Google Gemini API, HTML/CSS/JS  
+
+#### 📌 [InsightMail – AI-Powered Email Intelligence](https://github.com/Anand-b-patil/InsightMail)
+
+An AI-powered email intelligence platform that analyzes emails, identifies important information and helps users manage their inbox efficiently.
+
+**Tech Stack:** Python, FastAPI, React, SQLite, SQLAlchemy, Ollama, Gemma-2B, RAG
+
 **Highlights:**
-- Smart **email summarization** using generative AI  
-- Automatic **task extraction**, action items & follow-ups  
-- Quick-reply generation for improved productivity  
-- Minimal and clean UI for faster workflow  
 
----
-
-#### 📌 [LeadBoost – AI-Powered Lead Generation Platform](https://github.com/Anand-b-patil/LeadBoost)
-An **AI-driven CRM platform** that automates lead scoring, enrichment, and personalized outreach.  
-**Tech:** React, Vite, Flask, Python, Google Gemini API  
-**Highlights:**
-- Intelligent lead scoring using Gemini API  
-- CSV import, lead filtering & insights  
-- Modular, scalable React + Flask architecture  
-
----
+- AI-powered email summarization and intent detection.
+- Sentiment, emotion and urgency analysis.
+- Automatic action-item and task extraction.
+- RAG-based contextual insights using local documents.
+- Smart reply generation.
+- Privacy-focused local LLM integration.
 
 #### 📌 [Hybrid CNN-LSTM for Solar Irradiance Forecasting](https://github.com/Anand-b-patil/Hybrid-CNN-LSTM-for-Solar-Irradiance-Forecasting)
-Short-term solar irradiance forecasting using **IR sky images** and hybrid deep learning.  
-**Tech:** PyTorch, TensorFlow, OpenCV, Flask  
-**Highlights:**
-- Improved RMSE from **47.24 → 33.51 W/m²**
-- IR image enhancement + bicubic interpolation  
 
----
+A hybrid deep learning model that combines sky images and time-series data for short-term solar irradiance forecasting.
+
+**Tech Stack:** Python, PyTorch, TensorFlow, EfficientNet, BiLSTM, OpenCV, Flask
+
+**Highlights:**
+
+- Combines CNN-based image feature extraction with BiLSTM.
+- Processes infrared sky images for forecasting.
+- Improved RMSE from 25.17 to 19.53 W/m².
+- Achieved 13.9% improvement compared with the LSTM-only approach.
+
+#### 📌 [LeadBoost – AI-Powered Lead Generation Platform](https://github.com/Anand-b-patil/LeadBoost)
+
+An AI-driven CRM platform designed to simplify lead management, lead scoring and personalized outreach.
+
+**Tech Stack:** React, Vite, Flask, Python, Google Gemini API
+
+**Highlights:**
+
+- AI-powered lead scoring.
+- CSV import and lead management.
+- Lead filtering and insights.
+- Personalized outreach support.
 
 #### 📌 [Multilingual Speech Emotion Recognition](https://github.com/Anand-b-patil/Multilingual-speech-emotion-recognition-using-MFCC)
-Emotion detection from multilingual speech using MFCC, Chroma & Mel-Spectrograms.  
-**Tech:** TensorFlow, Keras, Librosa, scikit-learn  
-**Highlights:**
-- Real-time inference with CNN + LSTM  
-- Fully functional Flask web demo  
 
----
+A deep learning application that identifies emotions from multilingual speech using audio feature extraction and neural networks.
+
+**Tech Stack:** Python, TensorFlow, Keras, Librosa, Scikit-learn
+
+**Highlights:**
+
+- MFCC, Chroma and Mel-Spectrogram feature extraction.
+- CNN + LSTM-based emotion classification.
+- Flask-based web application.
 
 #### 📌 [Smart Chat – Offline Retrieval Chatbot](https://github.com/Anand-b-patil/Smart-Chat)
-An **offline**, retrieval-based chatbot for local text file corpora.  
-**Tech:** Flask, TF-IDF, Tailwind  
-**Highlights:**
-- Uses **TF-IDF + cosine similarity**  
-- Local `.txt` file corpus indexing  
-- Clean and simple chat UI  
 
----
+An offline retrieval-based chatbot that answers questions from locally stored text documents.
+
+**Tech Stack:** Python, Flask, TF-IDF, Cosine Similarity, Tailwind CSS
+
+**Highlights:**
+
+- Local text-file indexing.
+- TF-IDF-based document retrieval.
+- Offline question-answering functionality.
 
 #### 📌 [Smart Fertilizer Recommendation System](https://github.com/Anand-b-patil/Smart-Fertilizer-Recommendation-System)
-Recommends fertilizers using ML + expert rules.  
-**Tech:** scikit-learn, Streamlit  
+
+An ML-based fertilizer recommendation system that combines machine learning predictions with expert rules.
+
+**Tech Stack:** Python, Scikit-learn, Streamlit
+
 **Highlights:**
-- Achieved **96%+ accuracy**  
-- Introduced *Soil Health Index*  
-- User-friendly Streamlit UI  
+
+- 96%+ reported model accuracy.
+- Soil Health Index.
+- User-friendly Streamlit interface.
 
 ---
 
-### 🧰 Skills & Tools
+### 🧰 Skills & Technologies
 
-**Languages:**  
-Python • C++ • C • Java • SQL  
+**SAP Technologies**
 
-**Frameworks & Libraries:**  
-TensorFlow • PyTorch • Keras • Scikit-Learn • OpenCV  
+ABAP • ABAP Objects • ABAP Cloud • RAP • CDS Views • Open SQL • OData V4 • ALV • DDIC • BAPI • RFC • IDoc • BAdI • SAP S/4HANA • SAP BTP • SAP Joule Studio • Fiori Elements
 
-**Backend & Databases:**  
-FastAPI • Flask • MongoDB • MySQL • Docker  
+**Programming Languages**
 
-**Tools & Platforms:**  
-Git • GitHub • Jupyter • Colab • VS Code • Kaggle • Linux  
+Python • C++ • C • Java • SQL
 
----
+**AI / Machine Learning**
 
-### 🏆 Achievements
-🏅 **Ingenious 2k25 – Innovation Challenge**  
-Awarded for developing a **Multilingual Speech Emotion Recognition System** using LSTM, MFCC & Mel-Spectrograms for real-time emotion detection.
+Machine Learning • Deep Learning • NLP • RAG • LLMs • TensorFlow • PyTorch • Keras • Scikit-learn • OpenCV
 
-🏅 **CODE BHARAT 2025 – Hackathon (IIIT Dharwad)**  
-Secured **3rd Prize out of 130+ teams** for developing **InsightMail**, an AI-driven email intelligence system featuring:  
-• Intent & emotion detection  
-• Urgency & compliance analysis  
-• RAG-based contextual insights  
+**Backend & Frontend**
 
+FastAPI • Flask • React • Vite • HTML • CSS • JavaScript
+
+**Databases & Tools**
+
+SQLite • MySQL • MongoDB • Git • GitHub • Docker • Jupyter Notebook • Google Colab • VS Code • Linux
 
 ---
 
-### 📫 Connect with Me
-<p align="center">
-  <a href="https://www.linkedin.com/in/anand-b-patil/" target="_blank">
-    <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://github.com/Anand-b-patil" target="_blank">
-    <img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="mailto:ap6272440@gmail.com">
-    <img alt="Email" src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p>
+### 🏆 Achievements & Certifications
+
+🏅 **CODE BHARAT 2025 – Hackathon (IIIT Dharwad)**
+
+Secured **3rd Prize / 2nd Runner-Up among 130+ teams** for developing InsightMail, an AI-powered email intelligence platform.
+
+🏅 **Ingenious 2K25 – Innovation Challenge**
+
+Recognized for developing a Multilingual Speech Emotion Recognition System using deep learning techniques.
+
+🎓 **SAP Certified Associate – Back-End Developer – ABAP Cloud**
+
+[View SAP Certification](https://www.credly.com/badges/43f479a2-e7b4-4896-a062-5ead705a5008/public_url)
+
+🎓 **SAP Joule Studio**
+
+Completed the SAP AI certification roleplay assessment involving AI agent development, customer billing and financial closing scenarios.
 
 ---
 
-<p align="center">
-  ⚡ <strong>“Build. Learn. Innovate.”</strong> 🚀  
-</p>
+### 📫 Connect With Me
+
+\<p align="center">   \<a href="[https://www.linkedin.com/in/anand-b-patil/](https://www.linkedin.com/in/anand-b-patil/)" target="\_blank">     \<img src="[https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="[https://github.com/Anand-b-patil](https://github.com/Anand-b-patil)" target="\_blank">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="mailto\:ap6272440\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a> \</p>
+
+---
+
+\<p align="center">
+&#x20; ⚡ \<strong>Build. Learn. Innovate.\</strong> 🚀
+\</p>
